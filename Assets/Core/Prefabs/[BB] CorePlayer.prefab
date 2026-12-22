@@ -192,7 +192,7 @@ MonoBehaviour:
   groundedRadius: 0.28
   groundLayers:
     serializedVersion: 2
-    m_Bits: 1
+    m_Bits: 257
   slopeForce: 5
   slopeForceRayLength: 1.5
   isMovementEnabled: 1
